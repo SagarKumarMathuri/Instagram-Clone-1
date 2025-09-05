@@ -1,0 +1,29 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+#main {
+  display: flex;
+}
+#sidebar > ul > li {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  color: #262626;
+  font-family: Roboto;
+  font-size: 16px;
+  line-height: 24px;
+}
+#sidebar > ul > li > img {
+  padding-right: 16px;
+}
+
+#main-scrollable-container {
+  overflow-y: scroll;
+  background-color: bisque;
+  width: 80%;
+  height: 100vh;
+  overflow: hidden;
+  overflow-y: scroll;
+}
